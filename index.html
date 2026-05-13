@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adarsh Paradise</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f8f8f8;
+overflow-x:hidden;
+color:#222;
+}
+
+/* ===== NAVBAR ===== */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:16px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#7b0000;
+z-index:999;
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.logo{
+font-size:38px;
+font-family:'Cinzel',serif;
+font-weight:700;
+color:white;
+letter-spacing:1px;
+}
+
+nav{
+display:flex;
+gap:35px;
+align-items:center;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-size:15px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#d4c16c;
+}
+
+.phone{
+color:white;
+font-weight:500;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+height:100vh;
+position:relative;
+overflow:hidden;
+}
+
+.hero video{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.2);
+}
+
+.hero-buttons{
+position:absolute;
+bottom:100px;
+left:50%;
+transform:translateX(-50%);
+display:flex;
+gap:25px;
+z-index:10;
+}
+
+.hero-buttons a{
+padding:18px 40px;
+text-decoration:none;
+font-size:18px;
+font-weight:600;
+border-radius:10px;
+transition:0.3s;
+}
+
+.btn2{
+background:white;
+color:#7b0000;
+}
+
+.btn2:hover{
+transform:translateY(-5px);
+}
+
+/* ===== NEW LAUNCH ===== */
+
+.new-launch{
+padding:80px 8%;
+background:#f8f8f8;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.launch-card{
+background:white;
+width:100%;
+max-width:1200px;
+padding:60px;
+border-radius:30px;
+box-shadow:0 15px 40px rgba(0,0,0,0.12);
+text-align:center;
+position:relative;
+overflow:hidden;
+}
+
+.launch-card::before{
+content:'';
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:8px;
+background:linear-gradient(to right,#7b0000,#556b2f);
+}
+
+.launch-card h3{
+font-size:28px;
+color:#556b2f;
+margin-bottom:15px;
+font-weight:600;
+letter-spacing:1px;
+}
+
+.launch-card h1{
+font-size:58px;
+font-family:'Cinzel',serif;
+color:#7b0000;
+margin-bottom:15px;
+}
+
+.location-text{
+font-size:22px;
+margin-bottom:35px;
+color:#555;
+}
+
+.launch-features{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-bottom:35px;
+}
+
+.feature-box{
+background:#f5f5f5;
+padding:18px 30px;
+border-radius:12px;
+font-size:18px;
+font-weight:500;
+border:2px solid #556b2f;
+color:#333;
+}
+
+.price{
+font-size:42px;
+color:#7b0000;
+margin-bottom:35px;
+font-weight:700;
+}
+
+.launch-btn{
+display:inline-block;
+padding:18px 45px;
+background:#556b2f;
+color:white;
+text-decoration:none;
+font-size:18px;
+font-weight:600;
+border-radius:10px;
+transition:0.3s;
+}
+
+.launch-btn:hover{
+transform:translateY(-5px);
+background:#7b0000;
+}
+
+/* ===== SECTION ===== */
+
+section{
+padding:90px 8%;
+}
+
+.section-title{
+font-size:56px;
+text-align:center;
+margin-bottom:60px;
+color:#7b0000;
+font-family:'Cinzel',serif;
+}
+
+/* ===== AMENITIES ===== */
+
+.slider-wrapper{
+position:relative;
+max-width:1400px;
+margin:auto;
+overflow:hidden;
+}
+
+.slider{
+overflow:hidden;
+border-radius:25px;
+}
+
+.slide-track{
+display:flex;
+transition:0.6s;
+}
+
+.slide{
+min-width:25%;
+padding:10px;
+}
+
+.slide-box{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+.slide img{
+width:100%;
+height:240px;
+object-fit:cover;
+}
+
+.slide-text{
+background:#556b2f;
+padding:18px;
+color:white;
+font-size:22px;
+font-weight:500;
+text-align:center;
+}
+
+.arrow{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+width:60px;
+height:60px;
+border:none;
+border-radius:50%;
+background:#7b0000;
+color:white;
+font-size:30px;
+cursor:pointer;
+z-index:10;
+}
+
+.left{
+left:-30px;
+}
+
+.right{
+right:-30px;
+}
+
+/* ===== SPECIFICATIONS ===== */
+
+.spec-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.spec-card{
+background:white;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+cursor:pointer;
+transition:0.3s;
+}
+
+.spec-card:hover{
+transform:scale(1.03);
+}
+
+.spec-card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.spec-card h3{
+padding:18px;
+font-size:24px;
+text-align:center;
+}
+
+/* ===== FLOOR PLANS ===== */
+
+.floor-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:35px;
+}
+
+.floor-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.floor-card img{
+width:100%;
+height:320px;
+object-fit:cover;
+filter:blur(6px);
+}
+
+.floor-card h2{
+padding-top:25px;
+font-size:32px;
+color:#7b0000;
+}
+
+.floor-card button{
+margin:25px;
+padding:15px 35px;
+background:#556b2f;
+color:white;
+border:none;
+border-radius:8px;
+font-size:18px;
+cursor:pointer;
+}
+
+/* ===== LOCATION ===== */
+
+.location{
+text-align:center;
+}
+
+.location img{
+width:100%;
+max-width:1200px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.map-btn{
+display:inline-block;
+margin-top:30px;
+padding:16px 35px;
+background:#7b0000;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-size:18px;
+}
+
+/* ===== ABOUT ===== */
+
+.about{
+background:white;
+padding:60px;
+border-radius:20px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+line-height:2;
+font-size:18px;
+}
+
+/* ===== ENQUIRE ===== */
+
+.enquire{
+background:#7b0000;
+padding:90px 20px;
+text-align:center;
+color:white;
+}
+
+.form{
+max-width:550px;
+margin:auto;
+}
+
+.form input{
+width:100%;
+padding:16px;
+margin:14px 0;
+border:none;
+border-radius:10px;
+font-size:16px;
+}
+
+.form button{
+width:100%;
+padding:16px;
+border:none;
+background:#d4c16c;
+font-size:18px;
+font-weight:600;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* ===== BOTTOM BAR ===== */
+
+.bottom-bar{
+position:fixed;
+bottom:0;
+width:100%;
+display:flex;
+z-index:999;
+}
+
+.bottom-bar a{
+flex:1;
+text-align:center;
+padding:18px;
+font-size:20px;
+font-weight:600;
+text-decoration:none;
+color:white;
+}
+
+.call{
+background:#7b0000;
+}
+
+.whatsapp{
+background:#556b2f;
+}
+
+.brochure-btn{
+background:#d4c16c;
+color:black !important;
+}
+
+/* ===== POPUP ===== */
+
+.popup{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:1000;
+backdrop-filter:blur(6px);
+}
+
+.popup-box{
+background:#d4c16c;
+width:340px;
+padding:30px;
+border-radius:20px;
+position:relative;
+color:black;
+}
+
+.popup-box h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.popup-box input{
+width:100%;
+padding:12px;
+margin:12px 0;
+border:none;
+background:transparent;
+border-bottom:2px solid rgba(0,0,0,0.4);
+outline:none;
+font-size:15px;
+}
+
+.popup-box button{
+margin-top:18px;
+width:100%;
+padding:14px;
+background:#7b0000;
+border:none;
+color:white;
+font-size:16px;
+font-weight:600;
+border-radius:8px;
+cursor:pointer;
+}
+
+.close{
+position:absolute;
+top:10px;
+right:18px;
+font-size:28px;
+cursor:pointer;
+}
+
+@media(max-width:900px){
+
+header{
+padding:15px;
+flex-direction:column;
+gap:15px;
+}
+
+nav{
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.logo{
+font-size:28px;
+}
+
+.slide{
+min-width:100%;
+}
+
+.section-title{
+font-size:38px;
+}
+
+.bottom-bar a{
+font-size:16px;
+padding:14px;
+}
+
+.launch-card{
+padding:35px 25px;
+}
+
+.launch-card h1{
+font-size:38px;
+}
+
+.price{
+font-size:30px;
+}
+
+.feature-box{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+ADARSH PARADISE
+</div>
+
+<nav>
+<a href="#overview">Overview</a>
+<a href="#amenities">Amenities</a>
+<a href="#specifications">Specifications</a>
+<a href="#plans">Floor Plans</a>
+<a href="#location">Location</a>
+<a href="#about">About</a>
+</nav>
+
+<div class="phone">
+📞 +91 9611962298
+</div>
+
+</header>
+
+<!-- ===== HERO ===== -->
+
+<section class="hero" id="overview">
+
+<video autoplay muted loop playsinline>
+<source src="A1.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="hero-buttons">
+
+<a href="#enquire" class="btn2">
+⬇ View Brochure
+</a>
+
+</div>
+
+</section>
+
+<!-- ===== NEW LAUNCH ===== -->
+
+<section class="new-launch">
+
+<div class="launch-card">
+
+<h3>
+New Launch
+</h3>
+
+<h1>
+ADARSH PARADISE
+</h1>
+
+<p class="location-text">
+Hoskote, Bengaluru
+</p>
+
+<div class="launch-features">
+
+<div class="feature-box">
+✔ Flexible Payment
+</div>
+
+<div class="feature-box">
+✔ Premium Living
+</div>
+
+</div>
+
+<h2 class="price">
+Starting from ₹58 Lakhs
+</h2>
+
+<a href="#enquire" class="launch-btn">
+Enquire Now
+</a>
+
+</div>
+
+</section>
+
+<!-- ===== AMENITIES ===== -->
+
+<section id="amenities">
+
+<h2 class="section-title">
+Amenities
+</h2>
+
+<div class="slider-wrapper">
+
+<button class="arrow left" onclick="moveSlide(-1)">❮</button>
+
+<div class="slider">
+
+<div class="slide-track" id="slideTrack">
+
+<div class="slide">
+<div class="slide-box">
+<img src="A2.jpg">
+<div class="slide-text">Swimming Pool</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="slide-box">
+<img src="A3.jpg">
+<div class="slide-text">Indoor Games</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="slide-box">
+<img src="A4.jpg">
+<div class="slide-text">Club House</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="slide-box">
+<img src="A5.jpg">
+<div class="slide-text">Jogging Track</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="slide-box">
+<img src="A6.jpg">
+<div class="slide-text">Kids Play Area</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="slide-box">
+<img src="A7.jpg">
+<div class="slide-text">Gym</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<button class="arrow right" onclick="moveSlide(1)">❯</button>
+
+</div>
+
+</section>
+
+<!-- ===== SPECIFICATIONS ===== -->
+
+<section id="specifications">
+
+<h2 class="section-title">
+Specifications
+</h2>
+
+<div class="spec-grid">
+
+<div class="spec-card" onclick="openImage('A13.jpg')">
+<img src="A13.jpg">
+<h3>Painting</h3>
+</div>
+
+<div class="spec-card" onclick="openImage('A14.jpg')">
+<img src="A14.jpg">
+<h3>Toilets</h3>
+</div>
+
+<div class="spec-card" onclick="openImage('A15.jpg')">
+<img src="A15.jpg">
+<h3>Doors & Windows</h3>
+</div>
+
+<div class="spec-card" onclick="openImage('A16.jpg')">
+<img src="A16.jpg">
+<h3>Electrical Works</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- ===== FLOOR PLANS ===== -->
+
+<section id="plans">
+
+<h2 class="section-title">
+Master Plan & Floor Plan
+</h2>
+
+<div class="floor-container">
+
+<div class="floor-card">
+
+<img src="A21.jpg">
+
+<h2>2 BHK</h2>
+
+<button onclick="openPopup()">
+View Plan
+</button>
+
+</div>
+
+<div class="floor-card">
+
+<img src="A24.jpg">
+
+<h2>3 BHK</h2>
+
+<button onclick="openPopup()">
+View Plan
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===== LOCATION ===== -->
+
+<section id="location">
+
+<h2 class="section-title">
+Location
+</h2>
+
+<div class="location">
+
+<img src="A55.jpg">
+
+<br><br>
+
+<a href="https://maps.google.com" target="_blank" class="map-btn">
+Get Directions
+</a>
+
+</div>
+
+</section>
+
+<!-- ===== ABOUT ===== -->
+
+<section id="about">
+
+<h2 class="section-title">
+About Project
+</h2>
+
+<div class="about">
+
+<p>
+Adarsh Paradise offers premium 2 & 3 BHK apartments with luxurious interiors, elegant design, modern amenities, and excellent connectivity.
+Experience comfort, greenery, and world-class living crafted for modern families.
+</p>
+
+</div>
+
+</section>
+
+<!-- ===== ENQUIRE ===== -->
+
+<section class="enquire" id="enquire">
+
+<h2 class="section-title" style="color:white;">
+Enquire Now
+</h2>
+
+<div class="form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="text" placeholder="Phone Number">
+
+<input type="email" placeholder="Email Address">
+
+<button>
+Submit
+</button>
+
+</div>
+
+</section>
+
+<!-- ===== BOTTOM BAR ===== -->
+
+<div class="bottom-bar">
+
+<a href="tel:+919611962298" class="call">
+📞 Call Now
+</a>
+
+<a href="https://wa.me/919611962298" class="whatsapp">
+💬 WhatsApp
+</a>
+
+<a href="#enquire" class="brochure-btn">
+📄 Brochure
+</a>
+
+</div>
+
+<!-- ===== ENQUIRE POPUP ===== -->
+
+<div class="popup" id="popup">
+
+<div class="popup-box">
+
+<span class="close" onclick="closePopup()">×</span>
+
+<h2>Enquire Now</h2>
+
+<input type="text" placeholder="Name*">
+
+<input type="email" placeholder="E-mail*">
+
+<input type="text" placeholder="+91 Mobile No*">
+
+<button onclick="goToEnquire()">
+Submit
+</button>
+
+</div>
+
+</div>
+
+<!-- ===== IMAGE POPUP ===== -->
+
+<div class="popup" id="imagePopup">
+
+<div style="
+position:relative;
+max-width:90%;
+max-height:90%;
+">
+
+<span 
+onclick="closeImage()"
+style="
+position:absolute;
+top:-40px;
+right:0;
+font-size:40px;
+color:white;
+cursor:pointer;
+font-weight:bold;
+">
+×
+</span>
+
+<img 
+id="popupImage"
+src=""
+style="
+width:100%;
+max-height:90vh;
+border-radius:20px;
+object-fit:contain;
+">
+
+</div>
+
+</div>
+
+<!-- ===== SCRIPT ===== -->
+
+<script>
+
+let currentSlide = 0;
+
+const track = document.getElementById("slideTrack");
+
+const slides = document.querySelectorAll(".slide");
+
+function moveSlide(direction){
+
+const totalSlides = slides.length;
+const visibleSlides = window.innerWidth <= 900 ? 1 : 4;
+
+currentSlide += direction;
+
+if(currentSlide < 0){
+currentSlide = totalSlides - visibleSlides;
+}
+
+if(currentSlide > totalSlides - visibleSlides){
+currentSlide = 0;
+}
+
+const movePercentage =
+window.innerWidth <= 900 ? 100 : 25;
+
+track.style.transform =
+`translateX(-${currentSlide * movePercentage}%)`;
+
+}
+
+/* ===== AUTO SLIDE ===== */
+
+setInterval(()=>{
+moveSlide(1);
+},2000);
+
+/* ===== POPUP ===== */
+
+function openPopup(){
+
+document.getElementById("popup").style.display="flex";
+
+}
+
+function closePopup(){
+
+document.getElementById("popup").style.display="none";
+
+}
+
+function goToEnquire(){
+
+closePopup();
+
+document.getElementById("enquire")
+.scrollIntoView({
+behavior:'smooth'
+});
+
+}
+
+/* ===== AUTO OPEN POPUP AFTER 3 SEC ===== */
+
+window.onload = function(){
+
+setTimeout(()=>{
+openPopup();
+},3000);
+
+}
+
+/* ===== IMAGE POPUP ===== */
+
+function openImage(imageSrc){
+
+document.getElementById("imagePopup").style.display = "flex";
+
+document.getElementById("popupImage").src = imageSrc;
+
+}
+
+function closeImage(){
+
+document.getElementById("imagePopup").style.display = "none";
+
+}
+
+</script>
+
+</body>
+</html>
